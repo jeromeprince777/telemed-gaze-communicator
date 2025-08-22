@@ -1,0 +1,39 @@
+1. Required Software
+Python: You already have this installed via Anaconda.
+
+Visual Studio Build Tools: You need the C++ compiler.
+
+Download from: https://visualstudio.microsoft.com/downloads/
+
+During installation, you must select the "Desktop development with C++" workload.
+
+CMake: The build tool for dlib.
+
+Download from: https://cmake.org/download/
+
+During installation, you must select the option to "Add CMake to the system PATH for all users".
+
+2. Python Libraries
+Open your terminal (PowerShell or Anaconda Prompt) and run the following command to install all the necessary Python packages at once:
+
+Bash
+
+pip install pygame requests opencv-python numpy scipy pyautogui cmake dlib
+3. External Model File
+File Name: shape_predictor_68_face_landmarks.dat
+
+Download Link: http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2
+
+Action: You must unzip this file and place the .dat file in the exact same folder as your Python scripts.
+
+4. Your Project Files
+Make sure you have the following Python files in your project folder (C:\Users\jancy\Documents\hackathon):
+
+main.py
+
+patient_ui.py
+
+config.py
+
+telegram_bot.py
+
